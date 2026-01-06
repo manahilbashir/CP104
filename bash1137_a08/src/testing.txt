@@ -1,0 +1,84 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Manahil Bashir 
+ID:      169061137
+Email:   bash1137@wlu.ca
+Version: 2024-03-30
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Write a sentence: i drink bleach
+The sentence i drink bleach is -> I drink bleach.
+
+Write a sentence: i watch tv shows
+The sentence i watch tv shows is -> I watch tv shows.
+
+Write a sentence: IReadBooks.
+The sentence IReadBooks. is -> I read books.
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+a string: family
+The pluralized string is -> families
+
+a string: teacher
+The pluralized string is -> teachers
+
+a string: book
+The pluralized string is -> books
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+first string for ending comparison: QWE
+second string for ending comparison: bvm
+The suffix is -> 
+
+first string for ending comparison: walking
+second string for ending comparison: talking
+The suffix is -> alking
+
+first string for ending comparison: lying
+second string for ending comparison: riding
+The suffix is -> ing
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+a string: 923-0-123439-9
+-> False
+
+a string: 2828-22892
+-> False
+
+a string: 678-3-12345-0
+-> False
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+The word chain ['apple', 'elephant', 'tiger', 'rabbit', 'tiger'] is -> True
+
+The word chain ['apple', 'elephant', 'tiger', 'rabbit', 'tiger'] is -> True
+
+The word chain ['apple', 'elephant', 'tiger', 'rabbit', 'tiger'] is -> True
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+
+-------------------------------------------------------
+t08
+-------------------------------------------------------
+
+-------------------------------------------------------
+

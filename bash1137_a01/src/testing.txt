@@ -1,0 +1,99 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Manahil Bashir 
+ID:      169061137
+Email:   bash1137@wlu.ca
+Version: 2024-01-30
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+The book title is, "Learn Python in 21 Days".
+What's mine is mine, and what's yours is mine.
+Three things cannot be long hidden:
+the sun,
+the moon,
+and the truth.
+You have enemies? Good. That means you've stood up for something, sometime in your life." Winston Churchill
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+What is your favourite food? hotdogs
+What is your favourite TV show? Hazbin Hotel
+I like to eat hotdogs while watching Hazbin Hotel
+
+What is your favourite food? pasta
+What is your favourite TV show? friends
+I like to eat pasta while watching friends
+
+What is your favourite food? burgers
+What is your favourite TV show? aot
+I like to eat burgers while watching aot
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Length in inches: 23
+Length in m: 0.5841999999999999
+
+Length in inches: 56
+Length in m: 1.4223999999999999
+
+Length in inches: 12
+Length in m: 0.30479999999999996
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Cost of 1 pizza slice: $3.45
+Number of pizza slices: 8
+Total cost of 8 pizza slices: $27.6
+
+Cost of 1 pizza slice: $7.89
+Number of pizza slices: 12
+Total cost of 12 pizza slices: $ 94.67999999999999
+
+Cost of 1 pizza slice: $0.99
+Number of pizza slices: 5
+Total cost of 5 pizza slices: $ 4.95
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Principal: $8000.00
+Interest (%): 5
+Number of years: 3
+Number of times interest compounded per year: 9
+Balance: $9290.82
+
+Principal: $1000
+Interest (%): 23
+Number of years: 4
+Number of times interest compounded per year: 2
+Balance: $2388.91
+
+Principal: $90000
+Interest (%): 6
+Number of years: 4
+Number of times interest compounded per year: 3
+Balance: $114141.76
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+
+-------------------------------------------------------
+t08
+-------------------------------------------------------
+
+-------------------------------------------------------
+

@@ -1,0 +1,93 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Manahil Bashir 
+ID:      169061137
+Email:   bash1137@wlu.ca
+Version: 2024-02-27
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Please enter a number between 1 and 7: 2
+The day of the week 2 is -> Monday
+
+Please enter a number between 1 and 7: 6
+The day of the week 6 is -> Friday
+
+Please enter a number between 1 and 7: 3
+The day of the week 3 is -> Tuesday
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Enter AQI: 677
+The pollution level of 677 is -> Hazardous
+
+Enter AQI: 123
+The pollution level of 123 is -> Unhealthy for Sensitive Groups
+
+Enter AQI: 40
+The pollution level of 40 is -> Good
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+First value: 2
+Second value: 3
+Third value: 3
+The largest product of 2.0,3.0,3.0 is -> 9
+
+First value: 7
+Second value: -23
+Third value: 9
+The largest product of 7.0,-23.0,9.0 is -> 63
+
+First value: 23
+Second value: 988
+Third value: 2
+The largest product of 23.0,988.0,2.0 is -> 22724
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+First colour: red
+Second colour: blue
+The colour mix of red and blue is -> fuchsia
+
+First colour: green
+Second colour: green
+The colour mix of green and green is -> green
+
+First colour: blue
+Second colour: blue
+The colour mix of blue and blue is -> blue
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Number: 12
+The number is -> Yee 
+
+Number: 1234
+The number is -> Nada 
+
+Number: 8
+The number is -> Nada 
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+
+-------------------------------------------------------
+t08
+-------------------------------------------------------
+
+-------------------------------------------------------
+

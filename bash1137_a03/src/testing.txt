@@ -1,0 +1,99 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Manahil Bashir 
+ID:      169061137
+Email:   bash1137@wlu.ca
+Version: 2024-02-17
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+area in square feet: 78
+footage to acres 78.0 is -> 0.001790633608815427
+
+area in square feet: 800000
+footage to acres 800000.0 is -> 18.365472910927455
+
+area in square feet: 238000
+footage to acres 238000.0 is -> 5.463728191000918
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+width of a lawn in metres: 7
+length of a lawn in metres: 5
+square metres cut per minute: 90
+The time it takes to mow the lawn is -> 0.3888888888888889
+
+width of a lawn in metres: 23
+length of a lawn in metres: 45
+square metres cut per minute: 20
+The time it takes to mow the lawn is -> 51.75
+
+width of a lawn in metres: 7
+length of a lawn in metres: 8
+square metres cut per minute: 4
+The time it takes to mow the lawn is -> 14.0
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+a date number in the format MMDDYYYY: 02121997
+-> 1997 , 2 , 12
+
+a date number in the format MMDDYYYY: 07132005
+-> 2005 , 7 , 13
+
+a date number in the format MMDDYYYY: 01162003
+-> 2003 , 1 , 16
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Numerator 1: 3
+Denominator 1: 5
+Numerator 2: 8
+Denominator 2: 9
+The product is -> (24, 45, 0.5333333333333333)
+
+Numerator 1: 12
+Denominator 1: 4
+Numerator 2: 15
+Denominator 2: 7
+The product is -> (180, 28, 6.428571428571429)
+
+Numerator 1: 2
+Denominator 1: 4
+Numerator 2: 5
+Denominator 2: 8
+The product is -> (10, 32, 0.3125)
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Time falling (s): 78
+The falling distance is  -> 29811.600000000002
+
+Time falling (s): 120
+The falling distance is  -> 70560.0
+
+Time falling (s): 50
+The falling distance is  -> 12250.0
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+
+-------------------------------------------------------
+t08
+-------------------------------------------------------
+
+-------------------------------------------------------
+

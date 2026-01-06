@@ -1,0 +1,79 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Manahil Bashir 
+ID:      169061137
+Email:   bash1137@wlu.ca
+Version: 2024-02-23
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+an integer: 456
+The sum of all even numbers from 2 is -> 52212
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+number of characters high: 4
+number of characters wide: 8
+the character to draw with: x
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+
+-------------------------------------------------------
+t09
+-------------------------------------------------------
+Take one down, pass it around, 2 bottles of beer on the wall.
+
+2 bottles of beer on the wall, 2 bottles of beer.
+Take one down, pass it around, 1 bottles of beer on the wall.
+
+1 bottles of beer on the wall, 1 bottles of beer.
+Take one down, pass it around, no more bottles of beer on the wall.
+
+No more bottles of beer on the wall, no more bottles of beer.
+Go to the store and buy some more, 99 bottles of beer on the wall.
+-------------------------------------------------------
+t10
+-------------------------------------------------------
+calories burnt per minute: 3
+start time in minutes: 6
+end time in minutes: 7
+increment in minutes: 3
+Calories burned after 6 minutes: 18.0
+Calories burned after 6 minutes: None
+
+-------------------------------------------------------
+t15
+-------------------------------------------------------
+number of values to process: 6
+Enter a value: 3
+Enter a value: 4
+Enter a value: 7
+Enter a value: 8
+Enter a value: 9
+Enter a value: 5
+Minimum: 3.0, Maximum: 9.0, Total: 36.0, Average: 6.0
+
+-------------------------------------------------------
+

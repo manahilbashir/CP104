@@ -1,0 +1,88 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Manahil Bashir 
+ID:      169061137
+Email:   bash1137@wlu.ca
+Version: 2024-03-23
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+An integer greater than 0: 4
+Factors of 4: [1, 2]
+
+An integer greater than 0: 12
+Factors of 12: [1, 2, 3, 4, 6]
+
+An integer greater than 0: 56
+Factors of 56: [1, 2, 4, 7, 8, 14, 28]
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Enter a positive number (enter 0 to stop): 2
+Enter a positive number (enter 0 to stop): 3
+Enter a positive number (enter 0 to stop): 4
+Enter a positive number (enter 0 to stop): 5
+Enter a positive number (enter 0 to stop): 0
+List of positive numbers: [2, 3, 4, 5]
+
+Enter a positive number (enter 0 to stop): 9
+Enter a positive number (enter 0 to stop): 8
+Enter a positive number (enter 0 to stop): 6
+Enter a positive number (enter 0 to stop): 0
+List of positive numbers: [9, 8, 6]
+
+Enter a positive number (enter 0 to stop): 5
+Enter a positive number (enter 0 to stop): 6
+Enter a positive number (enter 0 to stop): 12
+Enter a positive number (enter 0 to stop): 0
+List of positive numbers: [5, 6, 12]
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Indexes of 2 in [1, 2, 3, 4, 2, 5, 2] : [1, 4, 6]
+
+Indexes of 2 in [1, 2, 3, 4, 2, 5, 2] : [1, 4, 6]
+
+Indexes of 2 in [1, 2, 3, 4, 2, 5, 2] : [1, 4, 6]
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Minuend after subtraction: [1, 3, 5]
+
+Minuend after subtraction: [1, 3, 5]
+
+Minuend after subtraction: [1, 3, 5]
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Is sorted: False
+Index of first value not in order: 4
+
+Is sorted: False
+Index of first value not in order: 4
+
+Is sorted: False
+Index of first value not in order: 4
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+
+-------------------------------------------------------
+t08
+-------------------------------------------------------
+
+-------------------------------------------------------
+
